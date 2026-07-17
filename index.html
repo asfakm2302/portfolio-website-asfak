@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asfak Ansari | Data Entry & Computer Specialist</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Password Protection Overlay -->
+    <div id="password-screen">
+        <div class="glass-card login-box">
+            <i class="fa-solid fa-lock login-icon"></i>
+            <h2>Protected Portfolio</h2>
+            <p>Please enter the password to view Asfak's profile.</p>
+            <input type="password" id="portfolio-password" placeholder="Enter Password">
+            <button onclick="checkPassword()" class="btn primary-btn full-btn">Unlock Profile</button>
+            <p id="error-message" style="color: #ef4444; margin-top: 10px; font-size: 14px; display: none;">Incorrect Password! Try again.</p>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden by default until unlocked) -->
+    <div id="main-portfolio" style="display: none;">
+        
+        <!-- Interactive Star Background Canvas -->
+        <canvas id="starfield"></canvas>
+
+        <!-- Navigation Header -->
+        <header>
+            <a href="#home" class="logo">ASFAK<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#qualifications">Qualifications</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="resume.pdf" download="Asfak_Ansari_Resume.pdf" class="nav-btn">
+                <i class="fa-solid fa-download"></i> Resume
+            </a>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <div class="badge"><i class="fa-solid fa-circle-check"></i> Available for Opportunities</div>
+                    <h1>Hi, I'm <span class="gradient-text">Asfak Ansari</span></h1>
+                    <h2>Computer Operator & Data Entry Specialist</h2>
+                    <p>Highly disciplined Computer Applications & Data Management professional with expertise in MS Office suite, internet operations, and quick technical adaptability.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="resume.pdf" download="Asfak_Ansari_Resume.pdf" class="btn primary-btn">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn secondary-btn">
+                            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Accuracy & Precision</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">ADCA</span>
+                            <span class="stat-label">Certified Professional</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">'O' Level</span>
+                            <span class="stat-label">NIELIT Qualified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="image-card">
+                        <img src="https://i.postimg.cc/kXvj8sk4/Whats-App-Image-2026-07-11-at-11-44-38-AM.jpg" alt="Asfak Ansari" class="profile-img">
+                        <div class="floating-badge badge-1">
+                            <i class="fa-solid fa-file-excel"></i>
+                            <span>Excel & Data Entry</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span>NIELIT 'O' Level</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <span class="section-tag">INTRODUCTION</span>
+                <h2>About Me</h2>
+            </div>
+            <div class="glass-card about-card">
+                <p>
+                    I am a dedicated and hardworking Computer Operator and Data Entry professional with a robust background in computer operations, office documentation, and software management. Equipped with an <strong>ADCA (Advanced Diploma in Computer Applications)</strong> and <strong>NIELIT 'O' Level certification</strong>, I bring speed, accuracy, and strong attention to detail to every task.
+                </p>
+                <div class="highlights-grid">
+                    <div class="highlight-box">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h4>Detail Oriented</h4>
+                        <p>Precise data entry with near-zero error tolerance.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <i class="fa-solid fa-clock"></i>
+                        <h4>Punctual & Disciplined</h4>
+                        <p>Committed to strict deadlines and efficient workflows.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <i class="fa-solid fa-users"></i>
+                        <h4>Team Player</h4>
+                        <p>Excellent communication and collaborative mindset.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <span class="section-tag">MY EXPERTISE</span>
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="glass-card skill-box">
+                    <div class="skill-icon"><i class="fa-solid fa-desktop"></i></div>
+                    <h3>Office & Data Tools</h3>
+                    <div class="skill-tags">
+                        <span>MS Word</span>
+                        <span>MS Excel</span>
+                        <span>MS PowerPoint</span>
+                        <span>Data Entry</span>
+                        <span>Office Management</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-box">
+                    <div class="skill-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Certifications</h3>
+                    <div class="skill-tags">
+                        <span>ADCA Diploma</span>
+                        <span>NIELIT 'O' Level</span>
+                        <span>Document Processing</span>
+                        <span>System Operations</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-box">
+                    <div class="skill-icon"><i class="fa-solid fa-keyboard"></i></div>
+                    <h3>Operations & Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span>Hindi & English Typing</span>
+                        <span>Email & Internet Handling</span>
+                        <span>Quick Learner</span>
+                        <span>Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Qualifications Section -->
+        <section id="qualifications" class="section">
+            <div class="section-header">
+                <span class="section-tag">BACKGROUND</span>
+                <h2>Education & Timeline</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <span class="timeline-date">UP Board | 2026</span>
+                        <h3>12th Pass (Intermediate)</h3>
+                        <p>Completed higher secondary education with strong analytical and communication foundational skills.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <span class="timeline-date">UP Board | 2024</span>
+                        <h3>10th Pass (High School)</h3>
+                        <p>Successfully completed secondary school education with academic discipline.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <span class="section-tag">LET'S CONNECT</span>
+                <h2>Get In Touch</h2>
+            </div>
+            <div class="contact-container">
+                <div class="glass-card contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for job opportunities or computer operation requirements.</p>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <span>Phone</span>
+                            <p>+91 9792982402</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <p>asfakansari979298@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Location</span>
+                            <p>Uttar Pradesh, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-actions">
+                    <h3>Quick Actions</h3>
+                    <p>Download my resume directly or copy my email address:</p>
+                    <a href="resume.pdf" download="Asfak_Ansari_Resume.pdf" class="btn primary-btn full-btn mb-10">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download Resume PDF
+                    </a>
+                    <button onclick="copyEmail()" class="btn secondary-btn full-btn">
+                        <i class="fa-solid fa-copy"></i> Copy Email ID
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Asfak Ansari. Portfolio Website.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
